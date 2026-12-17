@@ -9,23 +9,29 @@
   </head>
 
   <body>
-    <div id="search">
-      <label for="episode-search">Search the site:</label>
-      <input type="search" id="episode-search" name="q" />
+    <div class="controls">
+      <div id="search">
+        <label for="episode-search">Search for episodes</label>
+        <input
+          type="search"
+          id="episode-search"
+          placeholder="Name or summary"
+        />
+      </div>
+
+      <div id="select">
+        <label for="episode-select">Pick an episode</label>
+        <select id="episode-select"></select>
+      </div>
     </div>
-    <div id="select">
-      <label for="episode-select">Choose an episode:</label>
-      <select id="episode-select" name="episode">
-      </select>
-      <button id="reset-button">Reset Selection</button>
-    </div>
+
+    <p id="episode-count"></p>
+
     <div id="episodes-container"></div>
     <template id="episode-card">
       <section>
-        <h3>
-          <span class="name"></span> -
-          <span class="episode-code"></span>
-        </h3>
+        <h3 class="name"></h3>
+        <p class="episode-code"></p>
 
         <img class="image" src="" alt="episode" />
         <div class="summary"></div>
@@ -37,10 +43,10 @@
     <!-- Loads YOUR javascript code -->
     <script type="module" src="script.js"></script>
     <footer>
-      "Data originally provided by
+      Data originally provided by
       <a href="https://www.tvmaze.com/" target="_blank" rel="noopener"
         >TVMaze.com</a
-      >"
+      >
     </footer>
   </body>
 </html>
